@@ -1,0 +1,2 @@
+import { PrimaryButton, SectionLabel } from "@/components/WorkshopUI";
+export default function NotFound() { return <main><section className="page-hero"><div className="shell" style={{ minHeight: 470, display: "flex", flexDirection: "column", justifyContent: "center" }}><SectionLabel>404 · página fora do ateliê</SectionLabel><h1>Essa página ainda<br /><em>não virou matéria.</em></h1><p className="lede">Volte para o começo e encontre uma oficina para fazer algo novo.</p><div><PrimaryButton href="/">Voltar para o início</PrimaryButton></div></div></section></main>; }

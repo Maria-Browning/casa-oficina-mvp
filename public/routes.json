@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Início"},{"path":"/oficinas","title":"Oficinas"},{"path":"/reservar","title":"Reservar oficina"},{"path":"/reservar/:workshopId","title":"Reservar oficina"}]}
